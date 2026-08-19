@@ -1,0 +1,10 @@
+{
+  "description": "Connects users for seamless communication in Vietnamese, enhancing language practice and cultural exchange for learners and native speakers alike.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
